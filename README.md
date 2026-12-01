@@ -1,8 +1,33 @@
-Site Web réalisé pendant le 1er semestre à l'IUT d'orsay en équipe de 2.
+# À la Croisée des Mondes – Travel Agency Website
 
-Dans le cadre de ce projet, il nous a été demandé de créer une agence de
-voyages. L’objectif étant de concevoir un site web destiné à cette agence
-de tourisme et de concevoir tous les éléments allant dans ce sens (nom de
-l’agence, identité visuelle).
+First-semester project at **IUT d'Orsay** (BUT Computer Science, module S1.06), made by a team of 2.
 
+The brief: invent a travel agency and build its website, along with everything that goes with it: the agency's name, logo and visual identity. Our agency, **À la Croisée des Mondes** ("Where Worlds Meet"), sells trips to fictional destinations.
 
+> The website content is in French.
+
+## Pages
+
+| File | Content |
+|---|---|
+| `index.html` | Home page |
+| `voyage.html` | Destinations |
+| `reservation.html` | Booking form |
+| `a_propos_de_nous.html` | About us |
+
+## Built with
+
+- HTML5 and CSS3 only (no framework), one stylesheet per page plus shared header, menu and footer styles
+- Custom font (Open Sans)
+
+## Run it
+
+No build step: clone the repository and open `index.html` in a browser.
+
+## Report
+
+The project report (in French) is included: [`S106-Rapport.pdf`](S106-Rapport.pdf).
+
+## My contribution
+
+<!-- Bastien: say which pages or parts you built. -->
