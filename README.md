@@ -24,10 +24,13 @@ The brief: invent a travel agency and build its website, along with everything t
 
 No build step: clone the repository and open `index.html` in a browser.
 
-## Report
-
-The project report (in French) is included: [`S106-Rapport.pdf`](S106-Rapport.pdf).
-
 ## My contribution
 
-<!-- Bastien: say which pages or parts you built. -->
+We were two, so I ended up working on every part of the project.
+
+- I built the home page (`index.html`) and the destinations page (`voyage.html`).
+- I set up the file structure and split the CSS into shared styles (header, menu, footer) plus one stylesheet per page.
+- I ran the W3C validation and fixed the errors across all four pages, mine and my teammate's, until every page passed with no errors.
+- I co-wrote the project report. The agency's name and visual identity came out of work we did together.
+
+My teammate built the About and Booking pages.
